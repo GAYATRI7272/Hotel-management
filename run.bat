@@ -1,0 +1,6 @@
+@echo off
+echo Activating virtual environment...
+call "C:\Users\Admin\Desktop\hotel_management_system\.venv\Scripts\activate.bat"
+echo Starting Flask app...
+python web_app.py
+pause
